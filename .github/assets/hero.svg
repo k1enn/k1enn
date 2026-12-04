@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="678" viewBox="0 0 880 678" xml:space="preserve" role="img" aria-label="man k1en: Dinh Trung Kien, back end developer from Vietnam">
+<defs><clipPath id="win"><rect x="6" y="46" width="858" height="618"/></clipPath></defs>
+<style>
+.ink{fill:#000}.paper{fill:#fff}.line{stroke:#000}.pline{stroke:#fff}.sec{fill:#404040}.mut{fill:#737373}
+.m{font:500 14px 'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}.b{font-weight:800}.u{text-decoration:underline}
+.h{font:900 76px 'Archivo Black','Arial Black',Impact,sans-serif}
+@media (prefers-color-scheme:dark){.ink{fill:#fff}.paper{fill:#0d1117}.line{stroke:#fff}.pline{stroke:#0d1117}.sec{fill:#F5F5F5}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+@keyframes blink{0%,50%{opacity:1}50.01%,100%{opacity:0}}
+@keyframes t1{0%,5.00%{transform:translateX(0);animation-timing-function:steps(6,end)}9.38%,100%{transform:translateX(50.4px)}}
+@keyframes s2{0%,1.25%{opacity:0}1.31%,98%{opacity:1}100%{opacity:0}}
+@keyframes w3{0%,1.25%{opacity:0}1.31%,11.88%{opacity:1}11.94%,100%{opacity:0}}
+@keyframes s4{0%,11.88%{opacity:0}11.94%,98%{opacity:1}100%{opacity:0}}
+@keyframes r5{0%,11.88%{transform:translateX(0);animation-timing-function:steps(15,end)}15.00%,100%{transform:translateX(814px)}}
+@keyframes s6{0%,16.25%{opacity:0}16.31%,98%{opacity:1}100%{opacity:0}}
+@keyframes t7{0%,21.25%{transform:translateX(0);animation-timing-function:steps(8,end)}26.25%,100%{transform:translateX(67.2px)}}
+@keyframes s8{0%,17.50%{opacity:0}17.56%,98%{opacity:1}100%{opacity:0}}
+@keyframes w9{0%,17.50%{opacity:0}17.56%,28.75%{opacity:1}28.81%,100%{opacity:0}}
+@keyframes s10{0%,28.75%{opacity:0}28.81%,98%{opacity:1}100%{opacity:0}}
+@keyframes s11{0%,30.63%{opacity:0}30.69%,98%{opacity:1}100%{opacity:0}}
+@keyframes s12{0%,31.38%{opacity:0}31.44%,98%{opacity:1}100%{opacity:0}}
+@keyframes s13{0%,33.06%{opacity:0}33.13%,98%{opacity:1}100%{opacity:0}}
+@keyframes s14{0%,33.81%{opacity:0}33.88%,98%{opacity:1}100%{opacity:0}}
+@keyframes s15{0%,35.50%{opacity:0}35.56%,98%{opacity:1}100%{opacity:0}}
+@keyframes s16{0%,36.25%{opacity:0}36.31%,98%{opacity:1}100%{opacity:0}}
+@keyframes s17{0%,37.00%{opacity:0}37.06%,98%{opacity:1}100%{opacity:0}}
+@keyframes s18{0%,38.69%{opacity:0}38.75%,98%{opacity:1}100%{opacity:0}}
+@keyframes s19{0%,39.44%{opacity:0}39.50%,98%{opacity:1}100%{opacity:0}}
+@keyframes s20{0%,40.19%{opacity:0}40.25%,98%{opacity:1}100%{opacity:0}}
+@keyframes s21{0%,40.94%{opacity:0}41.00%,98%{opacity:1}100%{opacity:0}}
+@keyframes s22{0%,41.69%{opacity:0}41.75%,98%{opacity:1}100%{opacity:0}}
+@keyframes s23{0%,42.44%{opacity:0}42.50%,98%{opacity:1}100%{opacity:0}}
+@keyframes s24{0%,44.13%{opacity:0}44.19%,98%{opacity:1}100%{opacity:0}}
+@keyframes s25{0%,44.88%{opacity:0}44.94%,98%{opacity:1}100%{opacity:0}}
+@keyframes s26{0%,48.44%{opacity:0}48.50%,98%{opacity:1}100%{opacity:0}}
+</style>
+<rect class="ink" x="14" y="14" width="862" height="660"/>
+<rect class="paper line" x="4" y="4" width="862" height="660" stroke-width="4"/>
+<rect class="ink" x="4" y="4" width="862" height="40"/>
+<rect class="pline" x="22" y="17" width="14" height="14" fill="none" stroke-width="2.5"/>
+<rect class="pline" x="46" y="17" width="14" height="14" fill="none" stroke-width="2.5"/>
+<rect class="pline" x="70" y="17" width="14" height="14" fill="none" stroke-width="2.5"/>
+<text class="m paper" x="104" y="29" textLength="126.0" lengthAdjust="spacingAndGlyphs" >k1en@vietnam: ~</text>
+<text class="m paper" x="846" y="29" text-anchor="end">zsh</text>
+<g clip-path="url(#win)">
+<g style="animation:s2 16.0s infinite;animation-delay:-14.5s"><text class="m mut" x="40" y="84" textLength="25.2" lengthAdjust="spacingAndGlyphs" >~ $</text><text class="m ink" x="73.6" y="84" textLength="50.4" lengthAdjust="spacingAndGlyphs" >whoami</text><g style="animation:t1 16.0s infinite;animation-delay:-14.5s"><rect class="paper" x="73.6" y="68" width="60.8" height="22"/><rect class="ink" x="73.6" y="70" width="8.4" height="18" style="animation:w3 16.0s infinite;animation-delay:-14.5s"/></g></g>
+<g style="animation:s4 16.0s infinite;animation-delay:-14.5s"><text class="h ink" x="40" y="158" textLength="794" lengthAdjust="spacingAndGlyphs">DINH TRUNG KIEN</text></g>
+<rect class="paper" x="36" y="96" width="814" height="76" style="animation:r5 16.0s infinite;animation-delay:-14.5s"/>
+<g style="animation:s6 16.0s infinite;animation-delay:-14.5s"><rect class="ink" x="40" y="174" width="343.2" height="30"/><text class="m paper" x="52" y="194" textLength="319.2" lengthAdjust="spacingAndGlyphs" >back end developer / vietnam / k1en.me</text></g>
+<g style="animation:s8 16.0s infinite;animation-delay:-14.5s"><text class="m mut" x="40" y="246" textLength="25.2" lengthAdjust="spacingAndGlyphs" >~ $</text><text class="m ink" x="73.6" y="246" textLength="67.2" lengthAdjust="spacingAndGlyphs" >man k1en</text><g style="animation:t7 16.0s infinite;animation-delay:-14.5s"><rect class="paper" x="73.6" y="230" width="77.6" height="22"/><rect class="ink" x="73.6" y="232" width="8.4" height="18" style="animation:w9 16.0s infinite;animation-delay:-14.5s"/></g></g>
+<g style="animation:s10 16.0s infinite;animation-delay:-14.5s"><rect class="ink" x="40" y="268" width="790" height="28"/><text class="m paper" x="52" y="287" textLength="58.8" lengthAdjust="spacingAndGlyphs" >K1EN(1)</text><text class="m paper" x="435.0" y="287" text-anchor="middle">User Commands</text><text class="m paper" x="818" y="287" text-anchor="end">K1EN(1)</text></g>
+<g style="animation:s11 16.0s infinite;animation-delay:-14.5s"><text class="m ink b" x="40" y="326" textLength="33.6" lengthAdjust="spacingAndGlyphs" >NAME</text></g>
+<g style="animation:s12 16.0s infinite;animation-delay:-14.5s"><text class="m sec" x="160" y="326" textLength="554.4" lengthAdjust="spacingAndGlyphs" >k1en: back end developer. Builds tools for real teams, then ships.</text></g>
+<g style="animation:s13 16.0s infinite;animation-delay:-14.5s"><text class="m ink b" x="40" y="363" textLength="67.2" lengthAdjust="spacingAndGlyphs" >SYNOPSIS</text></g>
+<g style="animation:s14 16.0s infinite;animation-delay:-14.5s"><text class="m sec" x="160" y="363" textLength="478.8" lengthAdjust="spacingAndGlyphs" >k1en --backend [.NET | NestJS | NodeJS] --ship cloudflare</text></g>
+<g style="animation:s15 16.0s infinite;animation-delay:-14.5s"><text class="m ink b" x="40" y="400" textLength="42.0" lengthAdjust="spacingAndGlyphs" >STACK</text></g>
+<g style="animation:s16 16.0s infinite;animation-delay:-14.5s"><text class="m sec" x="160" y="400" textLength="445.2" lengthAdjust="spacingAndGlyphs" >.NET  NestJS  NodeJS  Express  NextJS  ReactJS  Astro</text></g>
+<g style="animation:s17 16.0s infinite;animation-delay:-14.5s"><text class="m sec" x="160" y="423" textLength="571.2" lengthAdjust="spacingAndGlyphs" >PostgreSQL  MongoDB  SQL Server  Firebase  Cloudflare  Flutter  Java</text></g>
+<g style="animation:s18 16.0s infinite;animation-delay:-14.5s"><text class="m ink b" x="40" y="460" textLength="67.2" lengthAdjust="spacingAndGlyphs" >PROJECTS</text></g>
+<g style="animation:s19 16.0s infinite;animation-delay:-14.5s"><text class="m ink b" x="160" y="460" textLength="134.4" lengthAdjust="spacingAndGlyphs" >QuanLySellerCTLD</text><text class="m sec" x="328.0" y="460" textLength="294.0" lengthAdjust="spacingAndGlyphs" >money flow tracker, led a team of 4</text><text class="m mut" x="830" y="460" text-anchor="end">nextjs ci/cd</text></g>
+<g style="animation:s20 16.0s infinite;animation-delay:-14.5s"><text class="m ink b" x="160" y="483" textLength="151.2" lengthAdjust="spacingAndGlyphs" >QuanLyDesignerCTLD</text><text class="m sec" x="328.0" y="483" textLength="210.0" lengthAdjust="spacingAndGlyphs" >clothing template manager</text><text class="m mut" x="830" y="483" text-anchor="end">native js</text></g>
+<g style="animation:s21 16.0s infinite;animation-delay:-14.5s"><text class="m ink b" x="160" y="506" textLength="84.0" lengthAdjust="spacingAndGlyphs" >Hilu Learn</text><text class="m sec" x="328.0" y="506" textLength="260.4" lengthAdjust="spacingAndGlyphs" >blockchain e learning prototype</text><text class="m mut" x="830" y="506" text-anchor="end">nextjs supabase</text></g>
+<g style="animation:s22 16.0s infinite;animation-delay:-14.5s"><text class="m ink b" x="160" y="529" textLength="100.8" lengthAdjust="spacingAndGlyphs" >levents_shop</text><text class="m sec" x="328.0" y="529" textLength="260.4" lengthAdjust="spacingAndGlyphs" >MERN e commerce, admin + orders</text><text class="m mut" x="830" y="529" text-anchor="end">fullstack</text></g>
+<g style="animation:s23 16.0s infinite;animation-delay:-14.5s"><text class="m ink b" x="160" y="552" textLength="134.4" lengthAdjust="spacingAndGlyphs" >elsa-speak-clone</text><text class="m sec" x="328.0" y="552" textLength="235.2" lengthAdjust="spacingAndGlyphs" >Android English learning app</text><text class="m mut" x="830" y="552" text-anchor="end">android</text></g>
+<g style="animation:s24 16.0s infinite;animation-delay:-14.5s"><text class="m ink b" x="40" y="589" textLength="67.2" lengthAdjust="spacingAndGlyphs" >SEE ALSO</text></g>
+<g style="animation:s25 16.0s infinite;animation-delay:-14.5s"><text class="m ink u" x="160" y="589" textLength="84.0" lengthAdjust="spacingAndGlyphs" >k1en.me(1)</text><text class="m ink u" x="277.6" y="589" textLength="201.6" lengthAdjust="spacingAndGlyphs" >linkedin.com/in/k1enn(1)</text><text class="m ink u" x="512.8" y="589" textLength="159.6" lengthAdjust="spacingAndGlyphs" >github.com/k1enn(1)</text></g>
+<g style="animation:s26 16.0s infinite;animation-delay:-14.5s"><text class="m mut" x="40" y="634" textLength="25.2" lengthAdjust="spacingAndGlyphs" >~ $</text><rect class="ink" x="73.6" y="620" width="8.4" height="18" style="animation:blink 1s steps(1) infinite"/></g>
+</g>
+</svg>

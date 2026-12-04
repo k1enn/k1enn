@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="52" viewBox="0 0 184 52" role="img" aria-label="$ ls projects">
+<style>.ink{fill:#000}.paper{fill:#fff}.line{stroke:#000}
+.m{font:800 17px 'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+@media (prefers-color-scheme:dark){.ink{fill:#fff}.paper{fill:#0d1117}.line{stroke:#fff}}</style>
+<rect class="ink" x="8" y="8" width="174" height="42"/>
+<rect class="paper line" x="1.5" y="1.5" width="174" height="42" stroke-width="3"/>
+<text class="m ink" x="88.5" y="28" text-anchor="middle" textLength="132.6" lengthAdjust="spacingAndGlyphs">$ ls projects</text>
+</svg>
