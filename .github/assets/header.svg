@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="170" viewBox="0 0 860 170" role="img" aria-label="Dinh Trung Kien, back end developer">
+  <style>
+    .ink { fill: #000; } .paper { fill: #fff; } .line { stroke: #000; }
+    .h { font: 900 56px 'Archivo Black', 'Arial Black', Impact, sans-serif; letter-spacing: -1px; }
+    .m { font: 700 18px 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; }
+    @media (prefers-color-scheme: dark) {
+      .ink { fill: #fff; } .paper { fill: #0d1117; } .line { stroke: #fff; }
+    }
+  </style>
+  <!-- hard offset shadow, same as shadow-brutal-lg on the site -->
+  <rect class="ink" x="14" y="14" width="836" height="146"/>
+  <rect class="paper line" x="4" y="4" width="836" height="146" stroke-width="4"/>
+  <text class="ink h" x="32" y="86">DINH TRUNG KIEN</text>
+  <rect class="ink" x="32" y="106" width="330" height="30"/>
+  <text class="paper m" x="44" y="127">&gt; back end developer_</text>
+  <text class="ink m" x="808" y="127" text-anchor="end">k1en.site</text>
+</svg>
