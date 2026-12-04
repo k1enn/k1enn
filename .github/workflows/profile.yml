@@ -21,8 +21,8 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           # mono palette: 5 dot colors from empty to busiest day
           outputs: |
-            dist/snake-light.svg?color_snake=000000&color_dots=f5f5f5,d4d4d4,a3a3a3,525252,000000
-            dist/snake-dark.svg?color_snake=ffffff&color_dots=161b22,404040,737373,a3a3a3,ffffff
+            dist/snake-light.svg?color_snake=#000000&color_dots=#f5f5f5,#d4d4d4,#a3a3a3,#525252,#000000
+            dist/snake-dark.svg?color_snake=#ffffff&color_dots=#161b22,#404040,#737373,#a3a3a3,#ffffff
 
       # public github-readme-stats instance is paused, so render cards here
       - uses: stats-organization/github-readme-stats-action@v2

@@ -1,6 +1,6 @@
-<a href="https://k1en.site"><img src=".github/assets/header.svg" alt="Dinh Trung Kien, back end developer" width="100%"></a>
+<a href="https://k1en.me"><img src=".github/assets/header.svg" alt="Dinh Trung Kien, back end developer" width="100%"></a>
 
-<a href="https://k1en.site"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=800&color=737373&vCenter=true&width=600&lines=Back+end+dev+from+Vietnam;.NET+%2F+NestJS+%2F+NextJS;Shipping+on+Cloudflare+%2B+Postgres" alt="typing intro"></a>
+<a href="https://k1en.me"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=800&color=737373&vCenter=true&width=600&lines=Back+end+dev+from+Vietnam;.NET+%2F+NestJS+%2F+NextJS;Shipping+on+Cloudflare+%2B+Postgres" alt="typing intro"></a>
 
 ### `> whoami`
 
@@ -29,7 +29,7 @@ Back end developer from Vietnam. I build tools for real teams, then ship them.
 - **[elsa-speak-clone](https://github.com/k1enn/elsa-speak-clone)**: Android English learning app
 - **[software-engineer-notes](https://github.com/k1enn/software-engineer-notes)**: CS notes
 
-More at **[k1en.site/projects](https://k1en.site/projects)**
+More at **[k1en.me/projects](https://k1en.me/projects)**
 
 ### `> stats`
 
@@ -49,6 +49,5 @@ More at **[k1en.site/projects](https://k1en.site/projects)**
 
 ### `> connect`
 
-[![Site](https://img.shields.io/badge/k1en.site-000?style=for-the-badge&logo=googlechrome&logoColor=fff)](https://k1en.site)
+[![Site](https://img.shields.io/badge/k1en.me-000?style=for-the-badge&logo=googlechrome&logoColor=fff)](https://k1en.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=fff)](https://linkedin.com/in/k1enn)
-[![Facebook](https://img.shields.io/badge/Facebook-000?style=for-the-badge&logo=facebook&logoColor=fff)](https://www.facebook.com/imnotk1en)
